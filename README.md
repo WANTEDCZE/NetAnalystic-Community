@@ -2,7 +2,7 @@
 
 ![Version](https://img.shields.io/badge/version-3.0.0--rc.2.1-168a80) ![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-2563eb) ![Status](https://img.shields.io/badge/status-release%20candidate-orange)
 
-**Desktopová aplikace pro diagnostiku internetového připojení.** Cílem Community Edition je bezplatné soukromé, nekomerční využití s dostupným zdrojovým kódem; nejde o open-source projekt. Návrh licenčních podmínek čeká na schválení oprávněným držitelem práv ([návrh](LICENSE-DRAFT.md)). Toto je kandidát na vydání, nikoliv certifikovaný měřicí nástroj.
+**Desktopová aplikace pro diagnostiku internetového připojení.** Cílem Community Edition je bezplatné soukromé, nekomerční využití s dostupným zdrojovým kódem; nejde o open-source projekt. . Toto je kandidát na vydání, nikoliv certifikovaný měřicí nástroj.
 
 ## Přehled
 
